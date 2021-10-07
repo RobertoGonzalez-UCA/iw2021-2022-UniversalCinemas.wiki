@@ -20,6 +20,7 @@
 ***
 ### Tecnologías:
 * **Herramienta de gestión de la construcción:** Apache Maven.
+* **Herramientas de comunicación:** Slack.
 * **Frameworks de desarrollo:** Spring y Vaadin Flow.
 * **Herramienta de gestión de proyecto, control de versiones y documentación:** Github.
 * **Herramienta de diseño:** Figma.
