@@ -4,16 +4,16 @@
 * Agilizar la gestión interna
 
 **Objetivos de sistema:**
-* Proporcionar un front-office para consulta de la cartelera y compra de entradas:
+* **Proporcionar un front-office para consulta de la cartelera y compra de entradas:**
    - Se ofrecerá información completa y detallada sobre las películas en cartelera
    - Los usuarios registrados podrán adquirir entradas a través de sus ordenadores o dispositivos inteligentes
    - Se podrán adquirir entradas en el interior de los cines con la atención de los taquilleros o mediante quioscos de auto-servicio
 
-* Proporcionar un back-office para la gestión de la información del sistema:
+* **Proporcionar un back-office para la gestión de la información del sistema:**
    - Los administradores podrán gestionar de forma cómoda todos los datos relativos a los cines y sus salas
    - Los gestores podrán gestionar las películas, funciones diarias y precios, estrategias de fidelización de clientes (ofertas, bonos, etc)
 
-* Monitorizar la actividad de la empresa:
+* **Monitorizar la actividad de la empresa:**
    - Los gestores tendrán acceso a un cuadro de mandos de ayuda a la toma de decisiones que, mediante tablas y gráficas, permitirán conocer las 
    películas más taquilleras, los cines más rentables, los días y funciones más demandas, etc.
 
