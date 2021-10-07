@@ -17,15 +17,13 @@
    - Los gestores tendrán acceso a un cuadro de mandos de ayuda a la toma de decisiones que, mediante tablas y gráficas, permitirán conocer las 
    películas más taquilleras, los cines más rentables, los días y funciones más demandas, etc.
 
-
+***
 ### Tecnologías:
 * **Herramienta de gestión de la construcción:** Apache Maven.
 * **Frameworks de desarrollo:** Spring y Vaadin Flow.
 * **Herramienta de gestión de proyecto, control de versiones y documentación:** Github.
 * **Herramienta de diseño:** Figma.
 * **Arquitectura y base de datos:** Firebase (Firestore)
-
-
 
 ***
 ### Roles:
