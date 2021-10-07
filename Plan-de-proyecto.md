@@ -5,9 +5,9 @@
 
 **Objetivos de sistema:**
 * Proporcionar un front-office para consulta de la cartelera y compra de entradas:
-   1. Se ofrecerá información completa y detallada sobre las películas en cartelera
-   2. Los usuarios registrados podrán adquirir entradas a través de sus ordenadores o dispositivos inteligentes
-   3. Se podrán adquirir entradas en el interior de los cines con la atención de los taquilleros o mediante quioscos de auto-servicio
+   - Se ofrecerá información completa y detallada sobre las películas en cartelera
+   - Los usuarios registrados podrán adquirir entradas a través de sus ordenadores o dispositivos inteligentes
+   - Se podrán adquirir entradas en el interior de los cines con la atención de los taquilleros o mediante quioscos de auto-servicio
 
 * Proporcionar un back-office para la gestión de la información del sistema:
    1. Los administradores podrán gestionar de forma cómoda todos los datos relativos a los cines y sus salas
