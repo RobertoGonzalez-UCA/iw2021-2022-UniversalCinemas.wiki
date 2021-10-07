@@ -10,11 +10,11 @@
    - Se podrán adquirir entradas en el interior de los cines con la atención de los taquilleros o mediante quioscos de auto-servicio
 
 * Proporcionar un back-office para la gestión de la información del sistema:
-   1. Los administradores podrán gestionar de forma cómoda todos los datos relativos a los cines y sus salas
-   2. Los gestores podrán gestionar las películas, funciones diarias y precios, estrategias de fidelización de clientes (ofertas, bonos, etc)
+   - Los administradores podrán gestionar de forma cómoda todos los datos relativos a los cines y sus salas
+   - Los gestores podrán gestionar las películas, funciones diarias y precios, estrategias de fidelización de clientes (ofertas, bonos, etc)
 
 * Monitorizar la actividad de la empresa:
-   1. Los gestores tendrán acceso a un cuadro de mandos de ayuda a la toma de decisiones que, mediante tablas y gráficas, permitirán conocer las 
+   - Los gestores tendrán acceso a un cuadro de mandos de ayuda a la toma de decisiones que, mediante tablas y gráficas, permitirán conocer las 
    películas más taquilleras, los cines más rentables, los días y funciones más demandas, etc.
 
 
