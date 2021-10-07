@@ -3,7 +3,7 @@
 * Modernizar los canales de venta de entradas de los cines para mejorar la experiencia y la satisfacción de los clientes
 * Agilizar la gestión interna
 
-**Objetivos de sistema**
+**Objetivos de sistema:**
 * Proporcionar un front-office para consulta de la cartelera y compra de entradas:
 1. Se ofrecerá información completa y detallada sobre las películas en cartelera
 2. Los usuarios registrados podrán adquirir entradas a través de sus ordenadores o dispositivos inteligentes
