@@ -35,4 +35,4 @@
 
 ***
 ### Roadmap:
-![](https://imgur.com/a/iZthOaD)
+[Roadmap](https://imgur.com/a/iZthOaD)
