@@ -34,5 +34,5 @@
 * **Juan Antonio González:** Server Admin, Software Architect.
 
 ***
-### Roadmap:
+### Enlaces destacados:
 [Roadmap](https://imgur.com/a/iZthOaD)
