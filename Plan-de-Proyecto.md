@@ -28,10 +28,11 @@
 
 ***
 ### Roles:
-* **General roles:** Tester, Developer, Documentary maker.
-* **Roberto González:** Scrum Master,  Analist.
-* **Juan Carlos Camacho:** Product Owner, UI Designer.
+* **General roles:** Tester, Developer, Documentation.
+* **Roberto González:** Scrum Master.
+* **Juan Carlos Camacho:** Product Owner.
 * **Juan Antonio González:** Server Admin, Software Architect.
+* **Rafael Rodríguez Calvente:** UI Desginer, Analyst,
 
 ***
 ### Enlaces destacados:
