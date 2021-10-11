@@ -32,7 +32,7 @@
 * **Roberto González:** Scrum Master.
 * **Juan Carlos Camacho:** Product Owner.
 * **Juan Antonio González:** Server Admin, Software Architect.
-* **Rafael Rodríguez Calvente:** UI Desginer, Analyst,
+* **Rafael Rodríguez Calvente:** UI Desginer, Analyst.
 
 ***
 ### Enlaces destacados:
