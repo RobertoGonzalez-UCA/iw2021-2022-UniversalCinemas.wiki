@@ -19,7 +19,7 @@
 
 ***
 ### Acuerdos de equipo:
-* **Done:** Debe estar subida a _GitHub_, pasar los _test unitarios_, al menos un compañero la ha revisado y está desplegada correctamente.
+* **Done:** La tarea debe estar implementada, subida a _GitHub_, pasar los _test unitarios_, al menos un compañero la ha revisado, se ha documentado y está desplegada correctamente.
 
 ***
 ### Scrum:
