@@ -18,6 +18,17 @@
    películas más taquilleras, los cines más rentables, los días y funciones más demandas, etc.
 
 ***
+### Acuerdos de equipo:
+* **Done:** Debe estar subida a _GitHub_, pasar los _test unitarios_, al menos un compañero la ha revisado y está desplegada correctamente.
+
+***
+### Scrum:
+* **Sprint backlog:** Cada 2 semanas.
+* **Sprint Review Meeting:** Cada 2 semanas.
+* **Sprint Planning Meeting:** Cada 2 semanas.
+* **Daily Scrum:** 10 minutos.
+
+***
 ### Tecnologías:
 * **Herramienta de gestión de la construcción:** Apache Maven.
 * **Herramientas de comunicación:** Slack.
