@@ -63,5 +63,15 @@
 > * Se ha utilizado un conjunto de técnicas para resolver problemas recurrentes en el desarrollo de software, también conocido como, **patrones de diseño**.
 
 ### Documento de pruebas.
+> * Las pruebas han sido realizadas de manera manual
+###### Prueba de registro
+> * Si se rellena algún campo, se avisa al usuario correctamente ![](https://imgur.com/a/9WqCn8p)
+> * Si el formato del correo no es correcto, se avisa al usuario ![](https://imgur.com/a/D4pZCbf)
+> * Una vez nos registramos, se guardan correctamente nuestros datos en la base de datos (la contraseña está encriptada) ![](https://imgur.com/a/sltYk7g) ![](https://imgur.com/a/V049Z0k)
+
+###### Prueba de inicio de sesión
+> * Si no introducimos los datos correctos, no se puede iniciar sesión ![](https://imgur.com/a/PRO0KJ6)
+> * Si introducimos los datos correctos, entramos en nuestro perfil. Para comprobar que estamos en el perfil correcto, nos vamos al apartado de perfil del menú y verificamos los datos ![](https://imgur.com/a/JJWqlM1) ![](https://imgur.com/a/1bIi6za)
+
 
 ### Documento de implantación.
