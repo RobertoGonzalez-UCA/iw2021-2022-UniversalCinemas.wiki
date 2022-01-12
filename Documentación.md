@@ -62,7 +62,10 @@
 ###### Aspectos de programación de interés:
 > * Se han respetado los principios _SOLID_.
 > * Se ha utilizado un conjunto de técnicas para resolver problemas recurrentes en el desarrollo de software, también conocido como, **patrones de diseño**.
-###### [Documento de tests](https://drive.google.com/file/d/1h9l5khvt1XtAS4eSeExKWf7BT1yQ5Stg/view?usp=sharing)
+
+###### Documento de tests
+> * [Enlace](https://drive.google.com/file/d/1h9l5khvt1XtAS4eSeExKWf7BT1yQ5Stg/view?usp=sharing)
+
 ### Documento de implantación.
 ######  Requisitos de instalación
 > * Es necesario añadir las líneas de código visibles en las imágenes al fichero `pom.xml`
