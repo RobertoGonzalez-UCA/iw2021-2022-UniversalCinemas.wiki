@@ -30,12 +30,15 @@
 > * El sistema no debe permitir la autenticación de un usuario no registrado.
 
 ###### Requisitos de información:
-> * [Diagrama UML](https://imgur.com/9WDfT65)
+> * [Diagrama UML](https://imgur.com/a/gnx9M9p)
 
 ###### Prototipado:
 > * Este prototipo fue diseñado **sin tener en cuenta** el diseño que tiene _Vaadin_, por lo que el diseño final difiere de este [prototipo inicial](https://www.figma.com/file/U389MsdkNu43MwGuM10Euf/UniversalCinemas-Design1.0?node-id=41%3A70).
 
 ### Documento de diseño e implementación.
+###### Descripción de la arquitectura física:
+> * 
+
 ###### Descripción de la arquitectura lógica:
 > * Se ha usado un **patrón arquitectónico** denominado _Layers_ el cuál se compone de 3 capas, estas son:
 > * **La capa de presentación** se encarga de generar el código que requieren los navegadores para visualizar las páginas y gestionar la interacción con el usuario.
@@ -50,6 +53,10 @@
 > * El paquete `views` en `src/main/java` contiene las vistas Java del lado del servidor de la aplicación.
 > * La carpeta `views` en `frontend/` contiene las vistas JavaScript del lado del cliente de la aplicación.
 > * La carpeta `themes` en `frontend/` contiene los estilos CSS personalizados.
+
+###### Aspectos de programación de interés:
+> * Se han respetado los principios _SOLID_.
+> * Se ha utilizado un conjunto de técnicas para resolver problemas recurrentes en el desarrollo de software, también conocido como, **patrones de diseño**.
 
 ### Documento de pruebas.
 
