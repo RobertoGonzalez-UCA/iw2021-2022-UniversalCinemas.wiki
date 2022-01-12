@@ -1,6 +1,6 @@
-***
 ### Documento de plan de proyecto.
-> * [Plan de proyecto](https://github.com/RobertoGonzalez-UCA/iw2021-2022-UniversalCinemas/wiki/Plan-de-Proyecto)
+ * [Plan de proyecto](https://github.com/RobertoGonzalez-UCA/iw2021-2022-UniversalCinemas/wiki/Plan-de-Proyecto)
+
 
 ### Documento de análisis de requisitos.
 ###### Requisitos funcionales:
@@ -35,6 +35,7 @@
 
 ###### Prototipado:
 > * Este prototipo fue diseñado **sin tener en cuenta** el diseño que tiene _Vaadin_, por lo que el diseño final difiere de este [prototipo inicial](https://www.figma.com/file/U389MsdkNu43MwGuM10Euf/UniversalCinemas-Design1.0?node-id=41%3A70).
+
 
 ### Documento de diseño e implementación.
 ###### Descripción de la arquitectura física:
@@ -79,6 +80,7 @@
 > * Es necesario añadir las líneas de código visibles en las imágenes al fichero `pom.xml`
 > * [Creación de perfil](https://imgur.com/a/tN0UE3w)
 > * [Adición de dependencia](https://imgur.com/a/gvYlhWn)
+> * [Adición de dependencia](https://imgur.com/IaU8J4v)
 
 ###### Configuración necesaria
 > * Hace falta tener instalado los siguientes paquetes, que se comprueban con los siguientes comandos:
