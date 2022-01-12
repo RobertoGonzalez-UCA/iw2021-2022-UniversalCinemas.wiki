@@ -1,10 +1,19 @@
-
 ***
 ### Documentación requerida:
 
 * **Documento de plan de proyecto.**
 
 * **Documento de análisis de requisitos.**
+###### Requisitos no funcionales:
+> * **Funcional**: El proyecto cumple con su objetivo, da acceso a un sistema de cine con un back-office y front-office. Además permite monitorizar la actividad de la empresa.
+> * **Seguro:** La App controla el acceso a los recursos, de tal forma que estos se usan por personas que están autorizadas. (Diferentes roles)
+> * **Compatible:** El sistema permite ser usado en Smartphones, TPV, ordenadores... entre otros dispositivos.
+> * **Portable:** (?)
+> * **Eficiente:** La aplicación tiene un consumo racional y aceptable de los recursos, pudiendo ser usada en dispositivos de bajo recursos como Smartphones.
+> * **Mantenible:** El proyecto ha sido creado de forma homogénea en todos módulos para asegurar así la fácil mantenibilidad y bajo coste.
+> * **Fiable:** La aplicación se comporta de forma esperada en los diferentes casos de uso.
+> * **Usable:** Es intuitiva, fácil de aprender y usar por el usuario final.
+
 ###### Tecnologías requeridas:
 > * **Herramienta de gestión de la construcción:** Apache Maven.
 > * **Herramientas de comunicación:** Slack.
