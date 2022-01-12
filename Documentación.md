@@ -90,4 +90,4 @@
 ###### Pasos para el arranque
 > * `mvn clean package -Pproduction` (construir la aplicación preparada para ser subida en producción)
 > * `mvn com.microsoft.azure:azure-webapp-maven-plugin:2.2.3:config` (configuración del despliegue)
-> * `mvn com.microsoft.azure:azure-webapp-maven-plugin:2.2.3:deploy` (comando para hacer el despliegue)
+> * `mvn package -Pproduction com.microsoft.azure:azure-webapp-maven-plugin:2.2.3:deploy` (comando para hacer el despliegue)
