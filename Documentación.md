@@ -23,6 +23,11 @@
 > * **Arquitectura y base de datos:** MySQL
 
 * **Documento de diseño e implementación.**
+###### Descripción de la arquitectura lógica:
+> * Se ha usado un **patrón arquitectónico** denominado _Layers_ el cuál se compone de 3 capas, estas son:
+> * **La capa de presentación** se encarga de generar el código que requieren los navegadores para visualizar las páginas y gestionar la interacción con el usuario.
+> * **La capa de negocio** se ocupa de ejecutar la lógica necesaria para soportar la funcionalidad de las aplicaciones.
+> * **La capa de acceso a datos** se usa para gestionar la información persistente en la base de datos, transacciones entre otras cosas.
 
 * **Documento de pruebas.**
 
