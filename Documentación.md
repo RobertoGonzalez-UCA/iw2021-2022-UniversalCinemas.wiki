@@ -2,8 +2,6 @@
 
 * **Documento de plan de proyecto.**
 
-***
-
 * **Documento de análisis de requisitos.**
 ###### Tecnologías requeridas:
 > * **Herramienta de gestión de la construcción:** Apache Maven.
@@ -13,14 +11,8 @@
 > * **Herramienta de diseño:** Figma.
 > * **Arquitectura y base de datos:** MySQL
 
-***
-
 * **Documento de diseño e implementación.**
 
-***
-
 * **Documento de pruebas.**
-
-***
 
 * **Documento de implantación.**
