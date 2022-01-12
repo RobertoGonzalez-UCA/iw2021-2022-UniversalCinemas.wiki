@@ -42,6 +42,15 @@
 > * **La capa de negocio** se ocupa de ejecutar la lógica necesaria para soportar la funcionalidad de las aplicaciones.
 > * **La capa de acceso a datos** se usa para gestionar la información persistente en la base de datos, transacciones entre otras cosas.
 
+###### Esquema resultante de la base de datos:
+> * [Esquema base de datos](https://imgur.com/9WDfT65)
+
+###### Estructura del código fuente:
+> * `MainView.java` en `src/main/java` contiene la configuración de navegación. También es la vista que envuelve a todas las demás vistas del proyecto siempre y cuando se haya requerido en ellas.
+> * El paquete `views` en `src/main/java` contiene las vistas Java del lado del servidor de la aplicación.
+> * La carpeta `views` en `frontend/` contiene las vistas JavaScript del lado del cliente de la aplicación.
+> * La carpeta `themes` en `frontend/` contiene los estilos CSS personalizados.
+
 ### Documento de pruebas.
 
 ### Documento de implantación.
