@@ -1,9 +1,10 @@
 ***
-### Documentación requerida:
+### Documento de plan de proyecto.
 
-* **Documento de plan de proyecto.**
+### Documento de análisis de requisitos.
+###### Requisitos funcionales:
+> * Están listados en los _issues_ del proyecto.
 
-* **Documento de análisis de requisitos.**
 ###### Requisitos no funcionales:
 > * **Funcional**: El proyecto cumple con su objetivo, da acceso a un sistema de cine con un back-office y front-office. Además permite monitorizar la actividad de la empresa.
 > * **Seguro:** La App controla el acceso a los recursos, de tal forma que estos se usan por personas que están autorizadas. (Diferentes roles)
@@ -14,21 +15,30 @@
 > * **Fiable:** La aplicación se comporta de forma esperada en los diferentes casos de uso.
 > * **Usable:** Es intuitiva, fácil de aprender y usar por el usuario final.
 
-###### Tecnologías requeridas:
+###### Requisitos tecnológicos:
 > * **Herramienta de gestión de la construcción:** Apache Maven.
 > * **Herramientas de comunicación:** Slack.
 > * **Frameworks de desarrollo:** Spring y Vaadin Flow.
 > * **Herramienta de gestión de proyecto, control de versiones y documentación:** Github.
 > * **Herramienta de diseño:** Figma.
-> * **Arquitectura y base de datos:** MySQL
+> * **Arquitectura y base de datos:** MySQL (Relacional)
 
-* **Documento de diseño e implementación.**
+###### Reglas de negocio:
+> * El sistema no debe permitir comprar entradas iguales (Mismo sesión, asiento y hora).
+> * El sistema no debe acceder a usuarios sin autorización a páginas administrativas y de monitoreo.
+> * El sistema no debe dejar registrarse a usuarios con el mismo email.
+> * El sistema no debe permitir la autenticación de un usuario no registrado.
+
+###### Requisitos de información:
+> * [Diagrama UML](https://imgur.com/9WDfT65)
+
+### Documento de diseño e implementación.
 ###### Descripción de la arquitectura lógica:
 > * Se ha usado un **patrón arquitectónico** denominado _Layers_ el cuál se compone de 3 capas, estas son:
 > * **La capa de presentación** se encarga de generar el código que requieren los navegadores para visualizar las páginas y gestionar la interacción con el usuario.
 > * **La capa de negocio** se ocupa de ejecutar la lógica necesaria para soportar la funcionalidad de las aplicaciones.
 > * **La capa de acceso a datos** se usa para gestionar la información persistente en la base de datos, transacciones entre otras cosas.
 
-* **Documento de pruebas.**
+### Documento de pruebas.
 
-* **Documento de implantación.**
+### Documento de implantación.
