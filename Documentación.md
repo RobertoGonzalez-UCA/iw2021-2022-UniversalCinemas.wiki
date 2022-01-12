@@ -6,7 +6,7 @@
 * **Documento de análisis de requisitos.**
 
 ***
-### Tecnologías requeridas:
+###### Tecnologías requeridas:
 * **Herramienta de gestión de la construcción:** Apache Maven.
 * **Herramientas de comunicación:** Slack.
 * **Frameworks de desarrollo:** Spring y Vaadin Flow.
