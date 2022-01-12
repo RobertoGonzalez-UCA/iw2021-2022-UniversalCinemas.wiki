@@ -37,7 +37,9 @@
 
 ### Documento de diseño e implementación.
 ###### Descripción de la arquitectura física:
-> * 
+> * Base de datos relacional, _MySQL_
+> * Contenedor de servlets, _Apache Tomcat_
+> * Servidor de hosting, _Azure_
 
 ###### Descripción de la arquitectura lógica:
 > * Se ha usado un **patrón arquitectónico** denominado _Layers_ el cuál se compone de 3 capas, estas son:
