@@ -1,5 +1,6 @@
 ***
 ### Documento de plan de proyecto.
+> * [Plan de proyecto](https://github.com/RobertoGonzalez-UCA/iw2021-2022-UniversalCinemas/wiki/Plan-de-Proyecto)
 
 ### Documento de análisis de requisitos.
 ###### Requisitos funcionales:
