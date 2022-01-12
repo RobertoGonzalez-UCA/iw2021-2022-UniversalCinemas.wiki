@@ -32,6 +32,9 @@
 ###### Requisitos de información:
 > * [Diagrama UML](https://imgur.com/9WDfT65)
 
+###### Prototipado:
+> * Este prototipo fue diseñado **sin tener en cuenta** el diseño que tiene _Vaadin_, por lo que el diseño final difiere de este [prototipo inicial](https://www.figma.com/file/U389MsdkNu43MwGuM10Euf/UniversalCinemas-Design1.0?node-id=41%3A70).
+
 ### Documento de diseño e implementación.
 ###### Descripción de la arquitectura lógica:
 > * Se ha usado un **patrón arquitectónico** denominado _Layers_ el cuál se compone de 3 capas, estas son:
