@@ -2,10 +2,9 @@
 
 * **Documento de plan de proyecto.**
 
+***
 
 * **Documento de análisis de requisitos.**
-
-***
 ###### Tecnologías requeridas:
 > * **Herramienta de gestión de la construcción:** Apache Maven.
 > * **Herramientas de comunicación:** Slack.
