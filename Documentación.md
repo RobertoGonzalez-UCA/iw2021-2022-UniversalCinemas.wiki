@@ -80,11 +80,12 @@
 > * [Creación de perfil](https://imgur.com/a/tN0UE3w)
 > * [Adición de dependencia](https://imgur.com/a/gvYlhWn)
 
-###### Configuración necesaria (tener instalado todas estas cosas, que se comprueban con los siguientes comandos)
-> * `java --version`
-> * `javac --version`
-> * `mvn --version`
-> * `az --version`
+###### Configuración necesaria
+> * Hace falta tener instalado los siguientes paquetes, que se comprueban con los siguientes comandos:
+> * Java `java --version`
+> * Java Compiler `javac --version`
+> * Maven `mvn --version`
+> * Azure `az --version`
 
 ###### Pasos para el arranque
 > * `mvn clean package -Pproduction` (construir la aplicación preparada para ser subida en producción)
