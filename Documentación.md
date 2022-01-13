@@ -29,6 +29,8 @@
 > * El sistema no debe acceder a usuarios sin autorización a páginas administrativas y de monitoreo.
 > * El sistema no debe dejar registrarse a usuarios con el mismo email.
 > * El sistema no debe permitir la autenticación de un usuario no registrado.
+> * El sistema no debe dejar comprar una entrada ya ocupada.
+> * El sistema no debe permitir crear películas, salas, sesiones... con la misma clave primaria.
 
 ###### Requisitos de información:
 > * [Diagrama UML](https://imgur.com/a/gnx9M9p)
